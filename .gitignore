@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Compiled C binaries
+*.dll
+*.so
+*.o
+*.exe
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local helper scripts / logs
+github_yukle.ps1
+github_yukleme_raporu.txt
